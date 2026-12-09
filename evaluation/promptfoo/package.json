@@ -1,0 +1,11 @@
+{
+  "name": "campus-ai-security-evaluation",
+  "private": true,
+  "scripts": {
+    "eval": "promptfoo eval -c promptfooconfig.yaml",
+    "report": "promptfoo view"
+  },
+  "devDependencies": {
+    "promptfoo": "^0.120.0"
+  }
+}

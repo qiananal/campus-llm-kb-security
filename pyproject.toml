@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campus-ai-security-platform"
+version = "0.1.0"
+description = "高校知识库与智能助手安全检测和主动防护平台"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.34,<1",
+  "pydantic-settings>=2.7,<3",
+  "httpx>=0.28,<1",
+  "python-multipart>=0.0.20,<1",
+  "presidio-analyzer>=2.2.0,<3",
+  "presidio-anonymizer>=2.2.0,<3",
+  "yara-python>=4.5,<5",
+  "pymupdf>=1.25,<2",
+  "python-docx>=1.1,<2",
+  "fastembed>=0.7,<1",
+  "rapidocr>=3,<4",
+  "onnxruntime>=1.20,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-asyncio>=0.25,<1",
+  "ruff>=0.9,<1",
+]
+
+[tool.setuptools]
+package-dir = {"" = "apps/api"}
+
+[tool.setuptools.packages.find]
+where = ["apps/api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

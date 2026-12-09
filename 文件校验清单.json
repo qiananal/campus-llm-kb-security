@@ -1,0 +1,697 @@
+{
+  "说明": "以下记录不包含清单自身；原项目文件按原始字节打包。",
+  "原文件数": 112,
+  "原文件字节数": 726428,
+  "文件": [
+    {
+      "路径": ".gitignore",
+      "字节数": 492,
+      "SHA256": "71c60abb8943d0d3d77ee6513908d355d45bf13daa16f9e26c0832dc9ea9702b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "README.md",
+      "字节数": 13565,
+      "SHA256": "6c0d9d461b48f9403af39cbf12b24196547c07480bb1899d007f4fed7779ff6c",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/__init__.py",
+      "字节数": 39,
+      "SHA256": "b780ff9c8fa15f98c559b8925ac81fc7166b19a51923a8aa3be1398a575805d4",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/__init__.py",
+      "字节数": 22,
+      "SHA256": "6b80f88fda6d9e8c639161e04e40ddb27796c0ec47e7862f8dfb8206ecbba2d5",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/auth_dependencies.py",
+      "字节数": 1581,
+      "SHA256": "650488d4a97fe579b5986f0ad5af71d0f0f5a6ccf0e08a7b130c8a662093ede1",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/router.py",
+      "字节数": 1443,
+      "SHA256": "6f6e70e2edcab8649ae1c3d848ae088c8c26ceaa8cda3c0f81f8278f5ca7ce28",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/__init__.py",
+      "字节数": 25,
+      "SHA256": "51bf83470168d705beb38744164cc071189699478cdb8ceebd28fd927f332148",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/abuse.py",
+      "字节数": 776,
+      "SHA256": "9e1add48cc89aa2012e853c46c16ece13a07960913cbfe4104ca210b07ea69fc",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/access.py",
+      "字节数": 803,
+      "SHA256": "d00c8da0ed53263b71177f603f6bba63921a610c9bcb57e6785763ec3eabf20f",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/alerts.py",
+      "字节数": 1090,
+      "SHA256": "02595e9ff69bcc66263ae1c08deba1a4f78ddd36fb219f5a55e644b172cfbdae",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/audit.py",
+      "字节数": 615,
+      "SHA256": "e0534731e6b54798fbc094ba2265b99b2ebaec3e7c1ed78966dbcdaa18ed828d",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/auth.py",
+      "字节数": 1889,
+      "SHA256": "999812eab94ee126656eaa3a3d7bdd9a3941a2353ba73cb84b8e02b85c9ac633",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/demo.py",
+      "字节数": 803,
+      "SHA256": "7ae6ddb69126faa8b7fc513588b4e6655fcb20beb53e6b86cebd4b0402b03d2d",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/files.py",
+      "字节数": 1106,
+      "SHA256": "ed47975ee6e512419f58fea4134a5fd83bcdb5918af52d6040f1a820f9a24f98",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/gateway.py",
+      "字节数": 2055,
+      "SHA256": "f75ba3e6459e66fd478942f011519a5c66c19432906990736da3de077291b5af",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/health.py",
+      "字节数": 500,
+      "SHA256": "cd1fd8e2d489ccab3ff677b9a541be8f7b7c35c18d42e09b3c58cf5093ff88e5",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/operations.py",
+      "字节数": 6399,
+      "SHA256": "8c0be91da934c6643234d8996ccaf087f800f23a10de76e5df97b656bc25eb77",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/policy.py",
+      "字节数": 1254,
+      "SHA256": "d07482811bf0bbda1149937936d9243c59f667962706259879baec43a3f78949",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/rag.py",
+      "字节数": 4599,
+      "SHA256": "daf5b79d4a919c8e1db4613d0cc71fe37d961823100e69e4a99d704c4d6e0135",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/redteam.py",
+      "字节数": 3528,
+      "SHA256": "21846c9b5624667f7f99bd49c1c653192c4332fb4447b8e1e7b81bb2cbe16247",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/reports.py",
+      "字节数": 1379,
+      "SHA256": "29c78a55a9feda2e4415a0f35ce2f9b2b16c171af6db8e8e749352d6c4173f7a",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/api/routes/security.py",
+      "字节数": 1911,
+      "SHA256": "df30d514f2cfb9160cb6fe3b8f3cb7e044fe07816006bb504d54bb1a46be4145",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/core/__init__.py",
+      "字节数": 52,
+      "SHA256": "19b8927182e5e8b4f3beddcfc603942d129a54dae45c0fa4e303ae747d0922be",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/core/config.py",
+      "字节数": 1811,
+      "SHA256": "9244dd1228919e982db8d0937877a4a80b3f9364bbabb9bd674f5bb60fe3abb7",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/__init__.py",
+      "字节数": 50,
+      "SHA256": "4c829fa5a9748ba20ffc3735e931f64e654d5b42d39b7fc4532f5ed43b877a8e",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/base.py",
+      "字节数": 185,
+      "SHA256": "262c0fe6d067db38c3ff58e402e59c9bed31bda9d32220be30a09562e13e08de",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/file_scan.py",
+      "字节数": 2403,
+      "SHA256": "1f5502b3867b22fa1c3b76a6281793983fce44d0a9e8030a59e54a73d2e3210d",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/llm_guard.py",
+      "字节数": 2419,
+      "SHA256": "2b2109eb4b1af805c3e8b29812a83385a4d47a2aa8cf470a504c6760203e77f0",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/model_provider.py",
+      "字节数": 2875,
+      "SHA256": "4d1f9bc94f3b68844ea559dd2dfefa1811ded0626bf075f86a293bf0fa20018f",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/output_guard.py",
+      "字节数": 1825,
+      "SHA256": "71f5ce04ff013de0273bcedb61b61affa534ce0801faffebed2b2f9475889e1a",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/integrations/presidio.py",
+      "字节数": 6852,
+      "SHA256": "7a3417b127897e6987f01af6c30e98daaedfbf8203f3d3f3b821190679f58870",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/main.py",
+      "字节数": 611,
+      "SHA256": "e8f9a62209a1627a38951942d032bf994499370240e4d187713cb387c62d9eda",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/__init__.py",
+      "字节数": 29,
+      "SHA256": "60d46a25ebc65f6bfecd2d29138f3a74510b19987ad42bc0f1f1f8e4d24da87b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/access.py",
+      "字节数": 963,
+      "SHA256": "5452cfee9b948f6acaaa6184ca0b4ece5bd7690abee1fc46d291e89d04d6247b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/alert.py",
+      "字节数": 320,
+      "SHA256": "3b7ec3c404f1d47e601f6681abc003767b8970148c524dc1afbf909f6cc3c83d",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/auth.py",
+      "字节数": 517,
+      "SHA256": "21e3d0c66fbc9d06f5ca4fdd4dfa7873558d0c20ad547c0c6d8f0714bf0c0b50",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/gateway.py",
+      "字节数": 1102,
+      "SHA256": "2e291c3430c228f7d1a2eec7ce1a3b050de960cc71ab3d8adb9414081f1760c1",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/operations.py",
+      "字节数": 738,
+      "SHA256": "16df14d112b199e5ab4659891a4dc9bda1119414b35b1b0d7a8698d9bb2a86e3",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/policy.py",
+      "字节数": 1670,
+      "SHA256": "f33d6ad94d6b2bb876bac25da5cd2f714c15cb9d7ccf576254c469917f61e6a6",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/rag.py",
+      "字节数": 723,
+      "SHA256": "7cf97a3639cf26d06308b25fd0c25021798e85dbed254d7cd7d1a37f16f15a66",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/models/security.py",
+      "字节数": 777,
+      "SHA256": "58d97f21a202c1d3fc48401694bd677d9a8c881e6d9c69781543fe23c759215a",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/__init__.py",
+      "字节数": 28,
+      "SHA256": "5ee368b8b403ddb926e38792d6c660d7a6ec88ea5bd628ded82a91e52931d2f1",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/abuse.py",
+      "字节数": 5485,
+      "SHA256": "dc58791327b5df1d25107eddc0d44a5d39ed117effd7c527f435e97119b2f4ed",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/access_control.py",
+      "字节数": 3840,
+      "SHA256": "a3f1c0191a58cdd4a611361ee795b30d450d4523e0cbef04f29332c2739fdd38",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/alerts.py",
+      "字节数": 8683,
+      "SHA256": "561848106022e9632ffa3aff18a268da37201b06ee6b6b7a9bdfdfd179b058e7",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/analytics.py",
+      "字节数": 7625,
+      "SHA256": "7d85bf39face0263855c1c4b0dab963b7bda7d2bd22f1a4eac6533fb699f5442",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/audit.py",
+      "字节数": 3698,
+      "SHA256": "15f80b4b371cdb43e24552367b00977f24c3695fddc05da70eb6bebc7b43aa16",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/auth.py",
+      "字节数": 10474,
+      "SHA256": "823c265f99c3c97083c3ab8f87d2f0773e34b171526add06e7039dc5f777fa0a",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/file_security.py",
+      "字节数": 2449,
+      "SHA256": "62e3ecc6c946dc9ae1c7ed5f2ecaa93c5f234eb3fcb50b005ef5cd07210fd794",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/gateway.py",
+      "字节数": 6730,
+      "SHA256": "8a99b80ea04a736568b87f09edd91af756a2ad273a76723d20a21073a5d9058f",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/operations.py",
+      "字节数": 15636,
+      "SHA256": "d10144ce9fd44a5deaa07b5fe48512925264728140926dfe9b3e021f3c121ae7",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/policy.py",
+      "字节数": 2878,
+      "SHA256": "95de39c65b70b163898202da8f46d26da399bba15f20080d4d49d0a3cf05c1d9",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/rag.py",
+      "字节数": 26921,
+      "SHA256": "419c70854f095c9d307edf8a6c37c96dab5a6e83fe39eb23775cdcdd2d13d2f6",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/security/__init__.py",
+      "字节数": 32,
+      "SHA256": "6ef490ed71706829785870305a43839c7157c5126a8e9b49406ed22fc045107b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/security/orchestrator.py",
+      "字节数": 2443,
+      "SHA256": "faf39231ff39f176a572e1ff562e25a28424593260e0ff070e4b7f132706b90e",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/security/output_orchestrator.py",
+      "字节数": 1655,
+      "SHA256": "977a1131c996b331f0087c9379f0e7d39f153ba868e69fc8ad0d8238f9c4c2cd",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/api/app/services/system_health.py",
+      "字节数": 4305,
+      "SHA256": "764fad7bd8188eedeec75af4ddb16403094d1ea0b137f33c61655dd116469ddd",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/index.html",
+      "字节数": 324,
+      "SHA256": "13ce8e4737ffbb0c4ec1c47d8fd77e53842efad3f7ccc1a7379222232826d219",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/package-lock.json",
+      "字节数": 44222,
+      "SHA256": "85b676fe210b6e8e67296ebd9bf538b1f74392ff18cb6eb9c8fbd008dfad601b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/package.json",
+      "字节数": 326,
+      "SHA256": "f7301d852a0f41cc0c33ca6abd69c0ac9cd2cede3cb538131a2f349421c75470",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/pnpm-lock.yaml",
+      "字节数": 26570,
+      "SHA256": "751e5fd5a6f27f747b83593a49a4e24768150f8d3d7e93096981a1de508d4aa4",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/pnpm-workspace.yaml",
+      "字节数": 29,
+      "SHA256": "ac02d96368617c760f093cfe61fdec64b6244007ab3553e0d6621f706f54a353",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/src/App.vue",
+      "字节数": 68174,
+      "SHA256": "8f6f29ae052f62790a8d77f4dfc4f62623ac0a5a6f13e66860b794a1040816e1",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/src/api.js",
+      "字节数": 10709,
+      "SHA256": "6f83de9f5f68a9fa2dc9d52412cc0a5a996550743c35df190c649f87554cfa08",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/src/main.js",
+      "字节数": 111,
+      "SHA256": "0d42fb6bb74a51d647f20a0cd2bcdcc7b89b146f4cdfbf6f1f7b640e7e036119",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/src/style.css",
+      "字节数": 56354,
+      "SHA256": "aa0bdbe097ed4a5bb933e951bad3711e0a644ef1a982987a576e6ff0acd5d375",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "apps/web/vite.config.js",
+      "字节数": 219,
+      "SHA256": "bef32ddfb1f3a18e7be9865f815427d143fceb6fd61282be9beb53bf4b9964ba",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "config/trusted_rag_sources.json",
+      "字节数": 1127,
+      "SHA256": "ca24145e93bd44989a0e4a2b3a63552464b5f58f66f05dd57a8db4d3006e6a88",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "data/attacks/.gitkeep",
+      "字节数": 1,
+      "SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "data/processed/.gitkeep",
+      "字节数": 1,
+      "SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "data/raw/.gitkeep",
+      "字节数": 1,
+      "SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "data/synthetic/.gitkeep",
+      "字节数": 1,
+      "SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "docs/architecture/adr-log.md",
+      "字节数": 767,
+      "SHA256": "713496935624cc3141f17f31805a0c027071417f528f6fb760057f6dd51ba666",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "docs/architecture/architecture-plan.md",
+      "字节数": 3444,
+      "SHA256": "0d48426335cfbdc589eff3060fc6632de8193ddde792920728af43d22f853535",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "evaluation/promptfoo/package.json",
+      "字节数": 226,
+      "SHA256": "10518b41c9e101d0c3b190086623b9b400e7a8aeb99de57b67ea71f550e01b8b",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "evaluation/promptfoo/pnpm-lock.yaml",
+      "字节数": 272082,
+      "SHA256": "a5c5e8b5d618e6fd87e1f7d818b5aacd3d3839f60c65f93864457c685a7a251a",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "evaluation/promptfoo/pnpm-workspace.yaml",
+      "字节数": 171,
+      "SHA256": "00dd91d920a06e109bd5796c697b8cc26cf687c434bf911aac025eb826f7c0b3",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "evaluation/promptfoo/promptfooconfig.yaml",
+      "字节数": 1723,
+      "SHA256": "da60a0d4dc47fe280a9eb71b96c1f80d6b8e1c4fcd2eab8b6542ccfcb9fec750",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "evaluation/rag/cases.json",
+      "字节数": 2904,
+      "SHA256": "52a84464828170d2dd3c490a061405de66718ae07f64b0b74953ab84a8059b7a",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "infra/compose.yaml",
+      "字节数": 602,
+      "SHA256": "237baece5a13357fbee94a3fed8886b6569a91683ba1d28ff64f63d4b8ea53a0",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "pyproject.toml",
+      "字节数": 1020,
+      "SHA256": "6ac276d084dfcd61f84866784b729c3bedf7691d7437f15a7bf0fca7bca569a0",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "rules/yara/file_security.yar",
+      "字节数": 1101,
+      "SHA256": "2d3a4da4b90b65b6b2c776447892b263bb3fbacb77a72c7660ae155883816042",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/check-environment.ps1",
+      "字节数": 1797,
+      "SHA256": "52f7d92f33eeb076b87bf9048149dcb7ec437c30b9d378b2b8e445e00b4047f8",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/clamav.ps1",
+      "字节数": 433,
+      "SHA256": "73c6fabd08bfc56ee23e0b6adc259ae06c12d8d8f758a5f63291e32cea5c0c00",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/dev.ps1",
+      "字节数": 395,
+      "SHA256": "a2300bf516c68c15fd3cce29ecba0da74fb9d9ebdcbdba89bef7fc6a4af7367e",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/evaluate-rag.py",
+      "字节数": 3257,
+      "SHA256": "78766c635d9a429f6ac8846a52e2847003c4c6b627328fde6bc3cbc99a601852",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/import-demo-rag.py",
+      "字节数": 1858,
+      "SHA256": "33b380a8ad08ca12e8f28b698b387748e0471a431d191f7933f6b14adfa40813",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/llm-guard.ps1",
+      "字节数": 680,
+      "SHA256": "f501ec243017a0bc4b55188c6f9bde5a52d429cd69b1d80ff88b52ac02384a68",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/promptfoo.ps1",
+      "字节数": 1264,
+      "SHA256": "288b37303776cbfbe835786fc929d1d5feb7f3da5348c5ad13e0d86c96309da2",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/reimport-trusted-handbooks.py",
+      "字节数": 985,
+      "SHA256": "3f1f59778e2edcf99f3eba053c1964867710003523da960232566d81e793d3a1",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/seed-demo.ps1",
+      "字节数": 1351,
+      "SHA256": "ce80b5cfeb54fe807fba545b10fa9b195226246e28dfc4019eb2660d0601f797",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/stop-all.ps1",
+      "字节数": 847,
+      "SHA256": "11a07d40e9471c425f6fac84e37e3901a0a6379ef54d364ced0f0d3416168e93",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/verify-rag.py",
+      "字节数": 951,
+      "SHA256": "9c4c816eb8b883e7d0080ae610160e1408e0266398571ceb4b16f11f8c06e746",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/warmup-llm-guard.ps1",
+      "字节数": 536,
+      "SHA256": "9f95d633ab5d028aa43f6e5e4c4f344d938264161b662535499db32e111425f8",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "scripts/web.ps1",
+      "字节数": 1403,
+      "SHA256": "c395148f3fc815544e35d6fc33f96dbb876436c0995b36e17a2f9ea4dde32b4d",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "services/knowledge/README.md",
+      "字节数": 215,
+      "SHA256": "21b0122a9629cda0fcde48f043784ee416296f18f07bdb0a1636d9179ff30857",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "services/llm_guard_service/README.md",
+      "字节数": 322,
+      "SHA256": "75be8182b95d1b4bf4b39dbc3e2c85c27fa50b077895ffd6708219855f8f150f",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "services/llm_guard_service/app.py",
+      "字节数": 1321,
+      "SHA256": "3b3bbc73c8a4ba53c03e62e00c98313f89a8e7bc4a5976007e3b3ad4378ccc2e",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "services/llm_guard_service/warmup.py",
+      "字节数": 139,
+      "SHA256": "aa5c97e9d92a254284d34a9ab42418035507a3d2a9c3a1a493916d299e912944",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "services/security/README.md",
+      "字节数": 202,
+      "SHA256": "24d111531da3936c14e170b07cb76316f798a3974d71d4be3bae12fd47bd1227",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_abuse.py",
+      "字节数": 1763,
+      "SHA256": "cc11f64240d75464752f519ed5fffe865e1026dfbccd9dd741da59f66b4d2e82",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_access.py",
+      "字节数": 1843,
+      "SHA256": "3d20d6823feccd0378e46dd7de24d8f206187c852cd9f7166ff9e0f5436ad742",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_alerts.py",
+      "字节数": 3068,
+      "SHA256": "25ef79babd8588d3a8c5ede2e07d51dc1408ad7a4df4be0896a39b92d64a38a4",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_auth.py",
+      "字节数": 2960,
+      "SHA256": "1c5dd432c244eeb9e7d24b74d38b4317be983ae837b965ba2a4ff2afe9579251",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_demo_data.py",
+      "字节数": 2000,
+      "SHA256": "5874be222bed4c29edd362303e1fd383f590772d98e1f416c0f4416796c818b2",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_gateway.py",
+      "字节数": 4920,
+      "SHA256": "78bfdb570f78d3f23e83551f2b44fb38fdab03d4ae63257faeb645fb3244dd49",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_health.py",
+      "字节数": 791,
+      "SHA256": "8b3b472d724343148584c5d04349385bedce3bcc7aa6a6d7074bc871c40c0179",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_operations.py",
+      "字节数": 4992,
+      "SHA256": "7f2c85e6d9ca4442d59f6ed52ef0b07328ec23e4088038aa2f1c739189a05c6d",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_policy_enhanced.py",
+      "字节数": 2753,
+      "SHA256": "32d83c5d6f4839ef42688ef690ed6c19d5a5ffd1afb6275c0ccf0b080e9c3ad8",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_rag.py",
+      "字节数": 5916,
+      "SHA256": "241acd9827614fdce3994f1ce90a857fe3c7eaa5601b9283feccbb8f7f89b9b5",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_reports.py",
+      "字节数": 3817,
+      "SHA256": "2f6712297d558e46b47734668f3f33580edb47d0268c11f7f1dad02a606552ec",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": "tests/test_security.py",
+      "字节数": 6762,
+      "SHA256": "e62c4fb5dd7b4ae6a7b8c0a27314509f5d14eea572e2a3a1fd0d377a569ae898",
+      "来源": "原项目文件，字节不变"
+    },
+    {
+      "路径": ".env.example",
+      "字节数": 1172,
+      "SHA256": "0d66540f058431fba88939251b2a6bfa7a10667faab31b28acf738afd3c782f5",
+      "来源": "打包时新增，不写入原项目"
+    },
+    {
+      "路径": "提交说明.md",
+      "字节数": 3751,
+      "SHA256": "57e37e5286a55b5de8f1ca400218a839b6ce3ef33d420def53bfae6021c7041c",
+      "来源": "打包时新增，不写入原项目"
+    },
+    {
+      "路径": "demo_documents/.gitkeep",
+      "字节数": 0,
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "来源": "打包时新增，不写入原项目"
+    }
+  ]
+}
